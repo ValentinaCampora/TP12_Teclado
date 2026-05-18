@@ -4,11 +4,15 @@ using UnityEngine;
 
 public class Key : MonoBehaviour
 {
+    bool pressed = false;
+
     void OnMouseDown(){
         Debug.Log("Click en " + gameObject.name);
-    }
-    
-    void KeyPress(){
+        transform.Translate(0, -1, 0);
         
     }
+    void OnMouseUp(){
+        transform.Translate(0, +1, 0);
+    }
+    
 }
